@@ -151,6 +151,23 @@ is set in the project's environment. The live link has the code in its address (
 it as the `x-access-code` header. Without it the API answers 401 and the app says to open the link from the submission
 page. The model keys and `SCENE_READER` are set in the Vercel project's environment, never in the repository.
 
+## Using it on a classroom board
+
+Interactive flat panels (SMART Board, Promethean ActivPanel, Clevertouch, Newline, Vibe) are large touchscreens with a
+built-in web browser. Open the live link in that browser and add `&board` to the address (or tap **Board mode** in the
+header). Board mode is remembered on that panel; `?board=0` turns it off.
+
+- **Board mode** sizes type to the screen width (about 25 px at 1920×1080, 50 px at 3840×2160), makes every control at
+  least 64 px tall, and switches off pinch zoom, pull to refresh, long-press text selection and sticky hover colours.
+  Turning it on asks for full screen; if the panel's browser refuses, a **Full screen** button stays in the header.
+- **Phone photo** remains the main way in: photograph the board, check the reading on the phone or the panel.
+- **Board image**: draw on the panel's own whiteboard app, export the page as PNG or JPG (most panels offer a QR code
+  to the phone, a USB stick or a cloud drive), then use **Bring in a board image**, drop the file on the page, or paste a
+  screenshot. PDF and SVG exports are refused with a message asking for an image.
+- **Dark boards.** Exports with light or coloured ink on black, or on a transparent background, are turned into dark
+  ink on white before reading (`src/capture/boardInk.ts`). The flip keeps each stroke's hue, so red ink stays red, and
+  the check screen says it happened. Playback then runs on the flipped image, so redrawn items stay visible.
+
 ### Stub modes (error states)
 
 The "Stub mode" menu in the header makes the stubs misbehave so the error screens can be checked:

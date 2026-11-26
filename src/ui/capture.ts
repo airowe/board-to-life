@@ -1,3 +1,4 @@
+import { pickBoardImage } from '../capture/pickImage';
 import { h } from './dom';
 
 const SAMPLE_URL = '/samples/ramp-ball-dominoes.png';
@@ -59,6 +60,41 @@ export const renderCapture = (root: HTMLElement, { onPhoto }: CaptureHandlers): 
     else status.textContent = 'Could not take a photo from the camera. Try again or upload one.';
   });
 
+  const takeBoardImage = (files: readonly File[]): void => {
+    const picked = pickBoardImage(files);
+    if (picked.ok) onPhoto(picked.file);
+    else status.textContent = picked.reason;
+  };
+  const boardInput = h('input', {
+    type: 'file',
+    accept: 'image/png,image/jpeg,image/webp,image/gif,image/bmp',
+    id: 'board-input',
+    onchange: () => takeBoardImage(Array.from(boardInput.files ?? [])),
+  });
+  const onPaste = (event: ClipboardEvent): void => {
+    const files = Array.from(event.clipboardData?.files ?? []);
+    if (files.length === 0) return;
+    event.preventDefault();
+    takeBoardImage(files);
+  };
+  const onDragOver = (event: DragEvent): void => {
+    event.preventDefault();
+    document.body.classList.add('dropping');
+  };
+  const onDragEnd = (): void => document.body.classList.remove('dropping');
+  const onDrop = (event: DragEvent): void => {
+    event.preventDefault();
+    onDragEnd();
+    takeBoardImage(Array.from(event.dataTransfer?.files ?? []));
+  };
+  const listeners = [
+    ['paste', onPaste],
+    ['dragover', onDragOver],
+    ['dragleave', onDragEnd],
+    ['drop', onDrop],
+  ] as const;
+  for (const [name, listener] of listeners) document.addEventListener(name, listener as EventListener);
+
   const useSample = async (): Promise<void> => {
     const response = await fetch(SAMPLE_URL);
     onPhoto(await response.blob());
@@ -77,10 +113,20 @@ export const renderCapture = (root: HTMLElement, { onPhoto }: CaptureHandlers): 
         h('button', { onclick: () => void startWebcam() }, 'Use the webcam'),
         h('button', { class: 'quiet', onclick: () => void useSample() }, 'Use the sample drawing'),
       ),
+      h(
+        'div',
+        { class: 'board-import' },
+        h('label', { class: 'file', for: 'board-input' }, 'Bring in a board image', boardInput),
+        h('p', { class: 'note' }, 'From a digital whiteboard: export the page as PNG or JPG, then pick it, drop it here, or paste a screenshot.'),
+      ),
       video,
       snap,
       status,
     ),
   );
-  return () => stopStream(video);
+  return () => {
+    stopStream(video);
+    onDragEnd();
+    for (const [name, listener] of listeners) document.removeEventListener(name, listener as EventListener);
+  };
 };
