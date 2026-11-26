@@ -500,3 +500,13 @@ button:disabled {
 .inline-error p {
   margin: 0 0 8px;
 }
+
+/* Students drag pieces on the stage between runs, by mouse or finger. */
+.stage.editable {
+  touch-action: none;
+  cursor: grab;
+}
+
+.stage.holding {
+  cursor: grabbing;
+}
