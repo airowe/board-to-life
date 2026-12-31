@@ -120,7 +120,10 @@ npm run dev
 
 Open http://127.0.0.1:5173.
 
-1. **Capture**: upload a photo, use the webcam, or click "Use the sample drawing". The photo is turned upright using
+1. **Capture**: upload a photo, use the webcam, or pick one of six sample drawings. Five are chain reactions drawn from
+   scenes in `src/samples/scenes.ts` by `npm run samples:draw`, and each one's outcome is pinned by its spec. They are
+   laid out with slack for reading errors: Muse Spark's readings of them played through the whole chain 11 times out of
+   11 when last checked. The stub reader always returns the first sample's scene, so the others only make sense with Muse Spark. The photo is turned upright using
    its EXIF orientation and scaled so its long edge is at most 1600 px, then sent as JPEG.
 2. **Check**: the check screen opens as soon as the scene is read; the predict questions are drafted while the teacher
    looks it over, and Approve stays disabled until they arrive. While the scene is read, the screen shows the seconds
@@ -183,6 +186,7 @@ This runs ESLint (typescript-eslint strict), `tsc --noEmit` (strict, `noUnchecke
 | `src/present/interpolate.spec.ts` | blending body states between physics steps |
 | `src/present/redraw.spec.ts` | drawing every frame while moving, one final frame once still, and again after a resize |
 | `server/stub.spec.ts` | stub endpoints, including rejection of invalid scenes and ungrounded drafts |
+| `src/samples/scenes.spec.ts` | every sample drawing has its image, reaches its predict point and plays out as described |
 | `src/checks/*.spec.ts` | drawing check set: pinned outcomes and their controls, drawings match their scenes, photo versions keep the same expectations and carry erased strokes, the HTTP reader (request shape, server errors, missing scene), item matching (renamed, nudged, misread, rescaled, reversed ramps, ropes, unflagged and invented marks), replay with a perfect reader, the stub, a changed outcome, an invalid scene and a failing reader |
 | `src/api.spec.ts` | client timeout, server error, network failure, and non-JSON error bodies become clear, retryable messages |
 

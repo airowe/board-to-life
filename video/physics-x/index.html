@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"projectName","type":"string","label":"Project name","default":"Board To Life"},{"id":"closing","type":"string","label":"Closing credit","default":"Built for the Meta hackathon"}]'>
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080">
+<title>Board To Life — Physics demo</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#f7f7f3;color:#1d2433;font-family:Inter,sans-serif}
+#root{position:relative;width:1920px;height:1080px}.footage{position:absolute;left:160px;top:0;width:1600px;height:900px;object-fit:contain}#drawing{background:#f7f7f3;object-fit:contain;padding:20px 120px}#reading{object-fit:cover;object-position:center top}
+.label{position:absolute;left:210px;top:150px;background:#1d2433;color:#fff;padding:16px 22px;font-size:46px;font-weight:700;z-index:20}
+#approval-board{position:absolute;left:130px;top:150px;width:850px;height:570px;object-fit:contain}#approval-focus{position:absolute;left:1040px;top:35px;width:760px;height:840px;object-fit:contain}
+</style></head>
+<body><div data-hf-id="hf-nlir" id="root" data-composition-id="main" data-start="0" data-duration="28.5" data-width="1920" data-height="1080" data-fps="30">
+<video data-hf-id="hf-ciu3" id="hook" class="clip footage" src="assets/hook-crop.mp4" data-start="0" data-duration="3.3" data-track-index="0" muted playsinline></video>
+<img data-hf-id="hf-6flk" id="drawing" class="clip footage" src="assets/drawing.png" alt="Original ramp, ball, and domino sample drawing" data-start="3.3" data-duration="1.7" data-track-index="0">
+<div data-hf-id="hf-rghw" id="sample-label" class="clip label" data-start="3.3" data-duration="1.7" data-track-index="3">Sample drawing</div>
+<video data-hf-id="hf-mgee" id="upload" class="clip footage" src="assets/read-crop.mp4" data-start="5" data-duration="0.8" data-media-start="0.6" data-track-index="0" muted playsinline></video>
+<video data-hf-id="hf-0hup" id="processing" class="clip footage" src="assets/processing-fast.mp4" data-start="5.8" data-duration="2.5" data-track-index="0" muted playsinline></video>
+<div data-hf-id="hf-uebn" id="speed-label" class="clip label" data-start="5.8" data-duration="2.5" data-track-index="3">Processing sped up</div>
+<img data-hf-id="hf-2l8p" id="reading" class="clip footage" src="assets/check.png" alt="Real Meta AI interpretation awaiting teacher approval" data-start="8.3" data-duration="1.366667" data-track-index="0">
+<video data-hf-id="hf-7g1n" id="approval" class="clip footage" src="assets/approve-crop.mp4" data-start="9.666667" data-duration="1.033333" data-track-index="0" muted playsinline></video>
+<img id="approval-board" class="clip" src="assets/reading-board.png" alt="Recognized board drawing" data-start="10.7" data-duration="2.8" data-track-index="0">
+<video id="approval-focus" class="clip" src="assets/approval-focus.mp4" data-start="10.7" data-duration="2.8" data-track-index="1" muted playsinline></video>
+<video data-hf-id="hf-uwva" id="prediction" class="clip footage" src="assets/lesson-crop.mp4" data-start="13.5" data-duration="7" data-track-index="0" muted playsinline></video>
+<video data-hf-id="hf-kl4c" id="closing-replay" class="clip footage" src="assets/hook-crop.mp4" data-start="20.5" data-duration="4" data-track-index="0" muted playsinline></video>
+<div data-hf-id="hf-i83s" id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="24.5" data-width="1920" data-height="1080" data-track-index="2" data-track-kind="captions" style="position:absolute;inset:0;z-index:30;pointer-events:none"></div>
+<div data-hf-id="hf-9aqs" id="ending" class="clip" data-composition-id="ending" data-composition-src="compositions/ending.html" data-start="24.5" data-duration="4" data-width="1920" data-height="1080" data-track-index="1" data-track-kind="graphics" style="position:absolute;inset:0;z-index:40"></div>
+<audio data-hf-id="hf-o7vn" id="voice-hook" src="assets/voice-hook.wav" data-start="0.18" data-duration="2.337506" data-track-index="4" data-volume="1"></audio>
+<audio data-hf-id="hf-ovfl" id="voice-intro" src="assets/voice-intro.wav" data-start="3.45" data-duration="3.973696" data-track-index="4" data-volume="1"></audio>
+<audio data-hf-id="hf-72nd" id="voice-check" src="assets/voice-check.wav" data-start="8.5" data-duration="3.774603" data-track-index="4" data-volume="1"></audio>
+<audio data-hf-id="hf-1r5g" id="voice-predict" src="assets/voice-predict.wav" data-start="13.7" data-duration="4.170023" data-track-index="4" data-volume="1"></audio>
+<audio data-hf-id="hf-46mz" id="voice-close" src="assets/voice-close.wav" data-start="20.7" data-duration="3.750023" data-track-index="4" data-volume="1"></audio>
+<audio data-hf-id="hf-1ek5" id="music" src="assets/bed.wav" data-start="0" data-duration="28.5" data-track-index="5" data-volume="0.7" data-fade-in="0.3" data-fade-out="1.2"></audio>
+</div><script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});tl.to({}, {duration:28.5});window.__timelines.main=tl;</script></body></html>

@@ -1,0 +1,2256 @@
+{
+  "version": 1,
+  "historyId": "bdd4c2bb-6da1-482b-965f-f31a562670fc",
+  "currentRevision": "9b159867-8b4c-44a1-a5f1-ec3cf133e9f1",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/1b/1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060"
+    },
+    "CLAUDE.md": {
+      "hash": "1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/1b/1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060"
+    },
+    "assets/voice-check.aiff": {
+      "hash": "73414a151469375cb519bf23fdc34224e863b0438ec216b1d85aa29b5c8ce59f",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/73/73414a151469375cb519bf23fdc34224e863b0438ec216b1d85aa29b5c8ce59f"
+    },
+    "assets/voice-close.aiff": {
+      "hash": "3aed4c07a4f0a63446b31cf98fd221d44163f6a8ad026074f6d61debce68e331",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/3a/3aed4c07a4f0a63446b31cf98fd221d44163f6a8ad026074f6d61debce68e331"
+    },
+    "assets/voice-hook.aiff": {
+      "hash": "4e33defa3fd9828ac4498ed9b9bbaad7d17aa0bf7a862b800aba7d02503389dd",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/4e/4e33defa3fd9828ac4498ed9b9bbaad7d17aa0bf7a862b800aba7d02503389dd"
+    },
+    "assets/voice-intro.aiff": {
+      "hash": "40a802be72cadbbb3d3033739f06badc84c23e40efec227f249f5ed117ddb4db",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/40/40a802be72cadbbb3d3033739f06badc84c23e40efec227f249f5ed117ddb4db"
+    },
+    "assets/voice-predict.aiff": {
+      "hash": "2347fcb382e1dfa7e8096fdc5d1092dadf7db2de09039fe8dff0f05c96c5013b",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/23/2347fcb382e1dfa7e8096fdc5d1092dadf7db2de09039fe8dff0f05c96c5013b"
+    },
+    "compositions/components/caption-clip-wipe.html": {
+      "hash": "f097681cf33950211870fc73c0d8316e0eec6cc5951f2bf50edd2f05a3cb7273",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/f0/f097681cf33950211870fc73c0d8316e0eec6cc5951f2bf50edd2f05a3cb7273"
+    },
+    "hyperframes.json": {
+      "hash": "369a9f805c0df19261d51cb6cbb1d4c169fb79bb2da3382f76e5caa29f7aee49",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/36/369a9f805c0df19261d51cb6cbb1d4c169fb79bb2da3382f76e5caa29f7aee49"
+    },
+    "hyperframes.lock.json": {
+      "hash": "8e036bd5e845f09f208df541e348b32e40bdfd8c1c84c043109ba457cbe3aeba",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/8e/8e036bd5e845f09f208df541e348b32e40bdfd8c1c84c043109ba457cbe3aeba"
+    },
+    "index.html": {
+      "hash": "eb0656f449ff3f69bed276c384cde47236bf62a8fafc046de2fa7265a37d0b45",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/eb/eb0656f449ff3f69bed276c384cde47236bf62a8fafc046de2fa7265a37d0b45"
+    },
+    "meta.json": {
+      "hash": "303dd1451fefca6f67014cee529381045ad2ed97a2e6f376ef8c89f87be31b2d",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/30/303dd1451fefca6f67014cee529381045ad2ed97a2e6f376ef8c89f87be31b2d"
+    },
+    "package.json": {
+      "hash": "a58ebd97d48df27ecdd16897db4c0d5c4e6ec908e917a66a5f653e239d3b72ee",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/a5/a58ebd97d48df27ecdd16897db4c0d5c4e6ec908e917a66a5f653e239d3b72ee"
+    },
+    "source/approve.webm": {
+      "hash": "0fad07e4b7c5e03993d9f5b1ba2fa40ea91c35144115771e78d5038f1a748209",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/0f/0fad07e4b7c5e03993d9f5b1ba2fa40ea91c35144115771e78d5038f1a748209"
+    },
+    "source/capture.png": {
+      "hash": "4f324e6252cfb6a7f7bb452895dccfdca17704956ff21944e05c6100da4097e1",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/4f/4f324e6252cfb6a7f7bb452895dccfdca17704956ff21944e05c6100da4097e1"
+    },
+    "source/check.png": {
+      "hash": "e2a375f73a5667bad68adaa0dee2e46f0f00d76db92376cf88add6e6c2344210",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e2/e2a375f73a5667bad68adaa0dee2e46f0f00d76db92376cf88add6e6c2344210"
+    },
+    "source/hook.webm": {
+      "hash": "caa1e5af61280fe0b4cbf8e9364271e69df07a723781fadbd94fd01571fcd3c8",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/ca/caa1e5af61280fe0b4cbf8e9364271e69df07a723781fadbd94fd01571fcd3c8"
+    },
+    "source/predict.png": {
+      "hash": "7916e37ed470deb23e34cc9214ce7deda86bcf0dd025db74da80b1f5284e776b",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/79/7916e37ed470deb23e34cc9214ce7deda86bcf0dd025db74da80b1f5284e776b"
+    },
+    "source/read.webm": {
+      "hash": "a1ccab7e64f78a63023629d569d8274216777cbe451c4d4791a003e75ad95de8",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/a1/a1ccab7e64f78a63023629d569d8274216777cbe451c4d4791a003e75ad95de8"
+    },
+    "source/ready.png": {
+      "hash": "3260b77de93354b791973fa0aa1ad119b3e8e33e75ed0495ca6ae37bc218fec2",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/32/3260b77de93354b791973fa0aa1ad119b3e8e33e75ed0495ca6ae37bc218fec2"
+    },
+    "source/record.mjs": {
+      "hash": "9affb97e66a90e703180ad2e32cba47258190caa42d51afe7817be92ba6348bd",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/9a/9affb97e66a90e703180ad2e32cba47258190caa42d51afe7817be92ba6348bd"
+    },
+    "source/recording-notes.json": {
+      "hash": "eb26bcc0670c47e3b4eab24172cde683450eacee3eeb8d7c633d063864417665",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/eb/eb26bcc0670c47e3b4eab24172cde683450eacee3eeb8d7c633d063864417665"
+    },
+    "source/lesson.webm": {
+      "hash": "2070b2bc0c59fb7013b7e9f807918e457b2ae11534cff379d5cffd4a4a47c90e",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/20/2070b2bc0c59fb7013b7e9f807918e457b2ae11534cff379d5cffd4a4a47c90e"
+    },
+    "assets/approve-crop.mp4": {
+      "hash": "c93d944393380843b1728c0cd70720b68502fa099abae9fcacc81f06388d24b4",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/c9/c93d944393380843b1728c0cd70720b68502fa099abae9fcacc81f06388d24b4"
+    },
+    "assets/approve.mp4": {
+      "hash": "637e518baef1a10a211b63fafcb7a6144be59d9386687f36edafe3f0291ee09c",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/63/637e518baef1a10a211b63fafcb7a6144be59d9386687f36edafe3f0291ee09c"
+    },
+    "assets/bed.wav": {
+      "hash": "1e5d65ac804b3ff94dda89e87cecbb1acf951062836acdcf437e6445436626cb",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/1e/1e5d65ac804b3ff94dda89e87cecbb1acf951062836acdcf437e6445436626cb"
+    },
+    "assets/check.png": {
+      "hash": "e2a375f73a5667bad68adaa0dee2e46f0f00d76db92376cf88add6e6c2344210",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e2/e2a375f73a5667bad68adaa0dee2e46f0f00d76db92376cf88add6e6c2344210"
+    },
+    "assets/drawing.png": {
+      "hash": "8e4ff48025539db6758dbbe2f1de98b05f1da7851161bdb38f5cec7956da5467",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/8e/8e4ff48025539db6758dbbe2f1de98b05f1da7851161bdb38f5cec7956da5467"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/hook-crop.mp4": {
+      "hash": "bbf8cfd56a77fce78b4fa28034ee36c933e9662a1a55777eb8ba1f444571f9a1",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/bb/bbf8cfd56a77fce78b4fa28034ee36c933e9662a1a55777eb8ba1f444571f9a1"
+    },
+    "assets/hook.mp4": {
+      "hash": "75f617823f286fe5eadbc47ea782328f009b58b91df46916b6cc3cef2f104984",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/75/75f617823f286fe5eadbc47ea782328f009b58b91df46916b6cc3cef2f104984"
+    },
+    "assets/lesson-crop.mp4": {
+      "hash": "031d09fb4c8d03dd1e01fcd9ab44c2c62216ac66d3a14e008bd50c4075232741",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/03/031d09fb4c8d03dd1e01fcd9ab44c2c62216ac66d3a14e008bd50c4075232741"
+    },
+    "assets/lesson.mp4": {
+      "hash": "98ba7cc8229f9b34d119c2877710697f2bce35fbd826a73e03d22975856e7203",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/98/98ba7cc8229f9b34d119c2877710697f2bce35fbd826a73e03d22975856e7203"
+    },
+    "assets/processing-fast.mp4": {
+      "hash": "2bc8b4ffe47752486289c919da99450539d186325b1205e4b0b73f03f8f9c8ca",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2b/2bc8b4ffe47752486289c919da99450539d186325b1205e4b0b73f03f8f9c8ca"
+    },
+    "assets/read-crop.mp4": {
+      "hash": "aa5c9f4816b7ef9c93023bd2833abc95c7b055cfc594005f49f744deed27743f",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/aa/aa5c9f4816b7ef9c93023bd2833abc95c7b055cfc594005f49f744deed27743f"
+    },
+    "assets/read.mp4": {
+      "hash": "e07470deb2c14d36e5ab3457c4dc92e9c94bd7b1a3e626e244f027ff493ef349",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e0/e07470deb2c14d36e5ab3457c4dc92e9c94bd7b1a3e626e244f027ff493ef349"
+    },
+    "assets/voice-check.wav": {
+      "hash": "2f687f361ccd47d684523fb68ac1f6fd3a1621eec74fd4af4893efc4e1dce460",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2f/2f687f361ccd47d684523fb68ac1f6fd3a1621eec74fd4af4893efc4e1dce460"
+    },
+    "assets/voice-close.wav": {
+      "hash": "2dbf87a790c40d3ca91633808cddf375316e9f8a5e87bdabd3c61b3498edb7ca",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2d/2dbf87a790c40d3ca91633808cddf375316e9f8a5e87bdabd3c61b3498edb7ca"
+    },
+    "assets/voice-hook.wav": {
+      "hash": "003e4ba62b4d47e40b1862a939355e1695977222246ab50c0ed2cc8567d33240",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/00/003e4ba62b4d47e40b1862a939355e1695977222246ab50c0ed2cc8567d33240"
+    },
+    "assets/voice-intro.wav": {
+      "hash": "8b77cb8e0af64a0cdae27865e0d9eab669e5f26ea280958a407cba74db158127",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/8b/8b77cb8e0af64a0cdae27865e0d9eab669e5f26ea280958a407cba74db158127"
+    },
+    "assets/voice-predict.wav": {
+      "hash": "b9c30550ec8df0aacd3977d06ad93d6fff6154d6ee0b07c4fff1d39549d24e9d",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/b9/b9c30550ec8df0aacd3977d06ad93d6fff6154d6ee0b07c4fff1d39549d24e9d"
+    },
+    "compositions/captions.html": {
+      "hash": "f1175071d47f36715bbafe5a9b8016be950f1bd41a61b9eb47455bfba7b08d3a",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/f1/f1175071d47f36715bbafe5a9b8016be950f1bd41a61b9eb47455bfba7b08d3a"
+    },
+    "compositions/ending.html": {
+      "hash": "0cd6924f03804150ac97328955f0883844bd9939015bd0e634b780c79998a5d3",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/0c/0cd6924f03804150ac97328955f0883844bd9939015bd0e634b780c79998a5d3"
+    },
+    "source/hook-sheet.jpg": {
+      "hash": "e249e8906b3b845c429ec1c95fdad56b41031ff2ec4b2f401b9c10a57659ccda",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e2/e249e8906b3b845c429ec1c95fdad56b41031ff2ec4b2f401b9c10a57659ccda"
+    },
+    "source/lesson-sheet.jpg": {
+      "hash": "248f34e080d237bbece116ea5f22bb1369ae4e9be185b24f9901f7c6804ebb9d",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/24/248f34e080d237bbece116ea5f22bb1369ae4e9be185b24f9901f7c6804ebb9d"
+    },
+    "source/prepare.py": {
+      "hash": "c127d7537d1a77d6a0b7e61bd12ac1899bfca490494a01588c8f9b342f87fccb",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/c1/c127d7537d1a77d6a0b7e61bd12ac1899bfca490494a01588c8f9b342f87fccb"
+    },
+    "SPEC.md": {
+      "hash": "0d51a443e4c70bdc6c4495826ff10d829bb540806a13e01e80feb0d395b7b988",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/0d/0d51a443e4c70bdc6c4495826ff10d829bb540806a13e01e80feb0d395b7b988"
+    },
+    "STORYBOARD.md": {
+      "hash": "5083d4e6f45a8fd414e2f484b4a4ee3fb3197e29f60142daf9c191443572ca86",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/50/5083d4e6f45a8fd414e2f484b4a4ee3fb3197e29f60142daf9c191443572ca86"
+    },
+    "source/approved.png": {
+      "hash": "99d45abaa4eb8c2634cc63972e215263ace1be4c3cb06ea541a40d1792619de1",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/99/99d45abaa4eb8c2634cc63972e215263ace1be4c3cb06ea541a40d1792619de1"
+    },
+    "source/approval-last.png": {
+      "hash": "ad69b4ea0d3797860bf24bf64570cf105066696255ca7ab5e9c6850954689d50",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/ad/ad69b4ea0d3797860bf24bf64570cf105066696255ca7ab5e9c6850954689d50"
+    },
+    "source/real-read.json": {
+      "hash": "2f9a71e7ab6287ae5656de166645a2f8cab9471113c55f58b7ab1e4995bb5140",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2f/2f9a71e7ab6287ae5656de166645a2f8cab9471113c55f58b7ab1e4995bb5140"
+    },
+    "source/real-questions.json": {
+      "hash": "089194274b974202cb0d206994cb00b526603625b4500ba2830c120c7598687b",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/08/089194274b974202cb0d206994cb00b526603625b4500ba2830c120c7598687b"
+    },
+    "source/approval-detail.webm": {
+      "hash": "673fa5f130c3445fc659ea8e9cc367a989e8bb997ecf09c5fa7e0ac8c3127158",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/67/673fa5f130c3445fc659ea8e9cc367a989e8bb997ecf09c5fa7e0ac8c3127158"
+    },
+    "source/approval-detail.png": {
+      "hash": "6410885fc578126e203bca29e5955720f5f5536d0de79cfb9c9edd6b594eaec3",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/64/6410885fc578126e203bca29e5955720f5f5536d0de79cfb9c9edd6b594eaec3"
+    },
+    "assets/approval-detail.mp4": {
+      "hash": "59be6d8e3e200eca2ca30e75c522bffd16d9c565344bd417392ef672f1750c55",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/59/59be6d8e3e200eca2ca30e75c522bffd16d9c565344bd417392ef672f1750c55"
+    },
+    "source/approval-sheet.jpg": {
+      "hash": "9e31840f72f249e42d5fda768b7be5fa26421dea15b8708ffdc879096d303328",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/9e/9e31840f72f249e42d5fda768b7be5fa26421dea15b8708ffdc879096d303328"
+    },
+    "assets/approval-focus.mp4": {
+      "hash": "20f538a13ee8d44b8ac80c0a5f0e7f6d029458f4c4a7d9ab20ed772c20be5e3e",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/20/20f538a13ee8d44b8ac80c0a5f0e7f6d029458f4c4a7d9ab20ed772c20be5e3e"
+    },
+    "assets/reading-board.png": {
+      "hash": "8a2949d2102a3d41ac8a6c6d7299b1a8eece1f3bec5769b4aec95222e2e17f04",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/8a/8a2949d2102a3d41ac8a6c6d7299b1a8eece1f3bec5769b4aec95222e2e17f04"
+    },
+    "source/check-report.log": {
+      "hash": "06f1d853d8a97639a3a75833daa732820bf9344fcf2f5f27765b4cb1fe17f8b9",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/06/06f1d853d8a97639a3a75833daa732820bf9344fcf2f5f27765b4cb1fe17f8b9"
+    },
+    "REVIEW.md": {
+      "hash": "60f98cd1844afccca4089f3b918c79c16f4144fe9bc89e4a7e44727d358cf8e0",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/60/60f98cd1844afccca4089f3b918c79c16f4144fe9bc89e4a7e44727d358cf8e0"
+    },
+    "assets/ASSETS.md": {
+      "hash": "b06cf83df7930c5d05d8bddacda8ccb375b23dac91fadf3f3ad1d93288fc5332",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/b0/b06cf83df7930c5d05d8bddacda8ccb375b23dac91fadf3f3ad1d93288fc5332"
+    },
+    "source/delivery-audio.json": {
+      "hash": "e4044e7f8620e17adc496ab2ccf730d92fd370572247c8c668e886cca3d48c7f",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e4/e4044e7f8620e17adc496ab2ccf730d92fd370572247c8c668e886cca3d48c7f"
+    },
+    "source/delivery-probe.json": {
+      "hash": "5a52221b4dba14d9e2650e2013e6e86171b3a3301132eae219ffa9ae0d988187",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/5a/5a52221b4dba14d9e2650e2013e6e86171b3a3301132eae219ffa9ae0d988187"
+    },
+    "source/delivery-sheet.jpg": {
+      "hash": "25529c41abefe0210d6d2eea4996896b83cd2668747aa7f5cadb6b31d5e7b9fa",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/25/25529c41abefe0210d6d2eea4996896b83cd2668747aa7f5cadb6b31d5e7b9fa"
+    },
+    "source/blackdetect.log": {
+      "hash": "b46c72d390bab70bfac69a2fabcdbcccc45df82f6ae1959f21da6940330cca47",
+      "content": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/b4/b46c72d390bab70bfac69a2fabcdbcccc45df82f6ae1959f21da6940330cca47"
+    }
+  },
+  "revisions": {
+    "d0cb14c4-03bc-4f17-8443-2a38318822fc": {
+      "actor": {
+        "kind": "agent",
+        "name": "codex"
+      },
+      "label": "Build recorded physics demo video",
+      "startedAt": 1793820301333,
+      "endedAt": 1793820435631.1858,
+      "files": {
+        "assets/approve-crop.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/c9/c93d944393380843b1728c0cd70720b68502fa099abae9fcacc81f06388d24b4"
+        },
+        "assets/approve.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/63/637e518baef1a10a211b63fafcb7a6144be59d9386687f36edafe3f0291ee09c"
+        },
+        "assets/bed.wav": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/1e/1e5d65ac804b3ff94dda89e87cecbb1acf951062836acdcf437e6445436626cb"
+        },
+        "assets/check.png": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e2/e2a375f73a5667bad68adaa0dee2e46f0f00d76db92376cf88add6e6c2344210"
+        },
+        "assets/drawing.png": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/8e/8e4ff48025539db6758dbbe2f1de98b05f1da7851161bdb38f5cec7956da5467"
+        },
+        "assets/gsap.min.js": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+        },
+        "assets/hook-crop.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/bb/bbf8cfd56a77fce78b4fa28034ee36c933e9662a1a55777eb8ba1f444571f9a1"
+        },
+        "assets/hook.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/75/75f617823f286fe5eadbc47ea782328f009b58b91df46916b6cc3cef2f104984"
+        },
+        "assets/lesson-crop.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/03/031d09fb4c8d03dd1e01fcd9ab44c2c62216ac66d3a14e008bd50c4075232741"
+        },
+        "assets/lesson.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/98/98ba7cc8229f9b34d119c2877710697f2bce35fbd826a73e03d22975856e7203"
+        },
+        "assets/processing-fast.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2b/2bc8b4ffe47752486289c919da99450539d186325b1205e4b0b73f03f8f9c8ca"
+        },
+        "assets/read-crop.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/aa/aa5c9f4816b7ef9c93023bd2833abc95c7b055cfc594005f49f744deed27743f"
+        },
+        "assets/read.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e0/e07470deb2c14d36e5ab3457c4dc92e9c94bd7b1a3e626e244f027ff493ef349"
+        },
+        "assets/voice-check.wav": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2f/2f687f361ccd47d684523fb68ac1f6fd3a1621eec74fd4af4893efc4e1dce460"
+        },
+        "assets/voice-close.wav": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2d/2dbf87a790c40d3ca91633808cddf375316e9f8a5e87bdabd3c61b3498edb7ca"
+        },
+        "assets/voice-hook.wav": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/00/003e4ba62b4d47e40b1862a939355e1695977222246ab50c0ed2cc8567d33240"
+        },
+        "assets/voice-intro.wav": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/8b/8b77cb8e0af64a0cdae27865e0d9eab669e5f26ea280958a407cba74db158127"
+        },
+        "assets/voice-predict.wav": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/b9/b9c30550ec8df0aacd3977d06ad93d6fff6154d6ee0b07c4fff1d39549d24e9d"
+        },
+        "compositions/captions.html": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/c3/c321484cd5d1c930f36bf4c0888227080a86919916da65c11cbf2d17c0cc6362"
+        },
+        "compositions/ending.html": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/26/269130b08841163307cee04f488c9162fecfdf19bf0c289192ca67d121cbf60f"
+        },
+        "index.html": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/6a/6a113838a27f17664b975753071997c5946b67f30c6d3d94c781d439c359f41a",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/7c/7cf2b06a3e0f54a4b29f4f85acaab31353ac006044a0c230a1043887fc43f9d6"
+        },
+        "source/hook-sheet.jpg": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e2/e249e8906b3b845c429ec1c95fdad56b41031ff2ec4b2f401b9c10a57659ccda"
+        },
+        "source/lesson-sheet.jpg": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/24/248f34e080d237bbece116ea5f22bb1369ae4e9be185b24f9901f7c6804ebb9d"
+        },
+        "source/prepare.py": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/c1/c127d7537d1a77d6a0b7e61bd12ac1899bfca490494a01588c8f9b342f87fccb"
+        },
+        "SPEC.md": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/36/367c798d15179056d3a1b3421819c103f0876b248c6af9f4903fa406d3a85b63"
+        },
+        "STORYBOARD.md": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/50/5083d4e6f45a8fd414e2f484b4a4ee3fb3197e29f60142daf9c191443572ca86"
+        }
+      }
+    },
+    "7943458e-8760-4cb7-bf13-d7b9a6a71e68": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820464338,
+      "endedAt": 1793820464446,
+      "files": {
+        "compositions/captions.html": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/c3/c321484cd5d1c930f36bf4c0888227080a86919916da65c11cbf2d17c0cc6362",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/d4/d4ed248ef7b90001ecad9fd34a364c87daf26dfe2962b0aaa5a7eb2653318a5d"
+        },
+        "compositions/components/caption-clip-wipe.html": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/56/5675efd493c78d3a50a744ae4eb4b2b60fff97c231a5b756f8991581fbe569c8",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/f0/f097681cf33950211870fc73c0d8316e0eec6cc5951f2bf50edd2f05a3cb7273"
+        },
+        "compositions/ending.html": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/26/269130b08841163307cee04f488c9162fecfdf19bf0c289192ca67d121cbf60f",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/0c/0cd6924f03804150ac97328955f0883844bd9939015bd0e634b780c79998a5d3"
+        },
+        "index.html": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/7c/7cf2b06a3e0f54a4b29f4f85acaab31353ac006044a0c230a1043887fc43f9d6",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/44/44fe99a833384009b11a3e03148eb8349b59faa3e7299dfcd30e6526c6e98867"
+        }
+      }
+    },
+    "e18f9cf6-fa2e-4295-9d09-0193eab6c2c4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820519324,
+      "endedAt": 1793820521324,
+      "files": {
+        "source/approved.png": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/99/99d45abaa4eb8c2634cc63972e215263ace1be4c3cb06ea541a40d1792619de1"
+        }
+      }
+    },
+    "ce7978b7-1e44-4b9e-ae18-0649844aae62": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820526240,
+      "endedAt": 1793820528241,
+      "files": {
+        "source/approval-last.png": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/ad/ad69b4ea0d3797860bf24bf64570cf105066696255ca7ab5e9c6850954689d50"
+        }
+      }
+    },
+    "15e9f041-0888-4886-87a3-ebadf7c741e0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820558944,
+      "endedAt": 1793820560946,
+      "files": {
+        "source/record.mjs": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/1f/1fc87ab15e1dca734a39b214070275c90fb0ed1769282bb313a49b85f2a0e80b",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/9a/9affb97e66a90e703180ad2e32cba47258190caa42d51afe7817be92ba6348bd"
+        }
+      }
+    },
+    "3def573a-7a72-4bd3-9841-ddf00de74370": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820595493,
+      "endedAt": 1793820597495,
+      "files": {
+        "source/real-read.json": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/2f/2f9a71e7ab6287ae5656de166645a2f8cab9471113c55f58b7ab1e4995bb5140"
+        }
+      }
+    },
+    "16002f87-904b-4c54-b97d-02fc3d555a7f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820615871,
+      "endedAt": 1793820618528,
+      "files": {
+        "source/approval-detail.webm": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "source/real-questions.json": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/08/089194274b974202cb0d206994cb00b526603625b4500ba2830c120c7598687b"
+        }
+      }
+    },
+    "df203988-70a8-42fa-8e6c-98759d27405a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820619438,
+      "endedAt": 1793820622397,
+      "files": {
+        "source/approval-detail.png": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/64/6410885fc578126e203bca29e5955720f5f5536d0de79cfb9c9edd6b594eaec3"
+        },
+        "source/approval-detail.webm": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/67/673fa5f130c3445fc659ea8e9cc367a989e8bb997ecf09c5fa7e0ac8c3127158"
+        }
+      }
+    },
+    "97b4c1cf-ef0f-46ed-9ba7-526e76e4e2ed": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820624193,
+      "endedAt": 1793820626553,
+      "files": {
+        "assets/approval-detail.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/59/59be6d8e3e200eca2ca30e75c522bffd16d9c565344bd417392ef672f1750c55"
+        }
+      }
+    },
+    "b2bc761e-3d77-4a3c-aa60-d57bddc9f775": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820638220,
+      "endedAt": 1793820640222,
+      "files": {
+        "source/approval-sheet.jpg": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/9e/9e31840f72f249e42d5fda768b7be5fa26421dea15b8708ffdc879096d303328"
+        }
+      }
+    },
+    "0e3d1359-a078-4ee7-9e54-1d44fc599387": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820662016,
+      "endedAt": 1793820664319,
+      "files": {
+        "assets/approval-focus.mp4": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/20/20f538a13ee8d44b8ac80c0a5f0e7f6d029458f4c4a7d9ab20ed772c20be5e3e"
+        },
+        "assets/reading-board.png": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/8a/8a2949d2102a3d41ac8a6c6d7299b1a8eece1f3bec5769b4aec95222e2e17f04"
+        }
+      }
+    },
+    "5592444a-767c-4361-b45e-7ad5b4f168ce": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820676886,
+      "endedAt": 1793820678892,
+      "files": {
+        "compositions/captions.html": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/d4/d4ed248ef7b90001ecad9fd34a364c87daf26dfe2962b0aaa5a7eb2653318a5d",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/f1/f1175071d47f36715bbafe5a9b8016be950f1bd41a61b9eb47455bfba7b08d3a"
+        },
+        "index.html": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/44/44fe99a833384009b11a3e03148eb8349b59faa3e7299dfcd30e6526c6e98867",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/eb/eb0656f449ff3f69bed276c384cde47236bf62a8fafc046de2fa7265a37d0b45"
+        },
+        "SPEC.md": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/36/367c798d15179056d3a1b3421819c103f0876b248c6af9f4903fa406d3a85b63",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/0d/0d51a443e4c70bdc6c4495826ff10d829bb540806a13e01e80feb0d395b7b988"
+        }
+      }
+    },
+    "9b9b8283-ee30-49f9-8d5b-e743874c47e4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820679147,
+      "endedAt": 1793820679791,
+      "files": {
+        "source/check-report.log": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "3b0edec6-f132-4022-a489-6d4d82f994ec": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820686562,
+      "endedAt": 1793820688563,
+      "files": {
+        "source/check-report.log": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/06/06f1d853d8a97639a3a75833daa732820bf9344fcf2f5f27765b4cb1fe17f8b9"
+        }
+      }
+    },
+    "9e63cc4f-cb5b-43aa-b1d0-5cddbe04ef97": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820716892,
+      "endedAt": 1793820718893,
+      "files": {
+        "assets/ASSETS.md": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/b0/b06cf83df7930c5d05d8bddacda8ccb375b23dac91fadf3f3ad1d93288fc5332"
+        },
+        "REVIEW.md": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/31/3102f7e1f5fc06eccefc34de77476613de95dc25f0098cbcd55a4ad971619559"
+        }
+      }
+    },
+    "aa7aede6-c077-4e02-886b-40b3606b5228": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820757559,
+      "endedAt": 1793820760759,
+      "files": {
+        "source/blackdetect.log": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/b4/b46c72d390bab70bfac69a2fabcdbcccc45df82f6ae1959f21da6940330cca47"
+        },
+        "source/delivery-audio.json": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/e4/e4044e7f8620e17adc496ab2ccf730d92fd370572247c8c668e886cca3d48c7f"
+        },
+        "source/delivery-probe.json": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/5a/5a52221b4dba14d9e2650e2013e6e86171b3a3301132eae219ffa9ae0d988187"
+        },
+        "source/delivery-sheet.jpg": {
+          "before": null,
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/25/25529c41abefe0210d6d2eea4996896b83cd2668747aa7f5cadb6b31d5e7b9fa"
+        }
+      }
+    },
+    "9b159867-8b4c-44a1-a5f1-ec3cf133e9f1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793820769469,
+      "endedAt": 1793820771471,
+      "files": {
+        "REVIEW.md": {
+          "before": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/31/3102f7e1f5fc06eccefc34de77476613de95dc25f0098cbcd55a4ad971619559",
+          "after": "/Users/adamrowe/.cache/hyperframes/history/bdd4c2bb-6da1-482b-965f-f31a562670fc/blobs/60/60f98cd1844afccca4089f3b918c79c16f4144fe9bc89e4a7e44727d358cf8e0"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "f3181e83-a282-4cbb-ad93-e81af6503bb0"
+    },
+    "revisions": {
+      "d0cb14c4-03bc-4f17-8443-2a38318822fc": [
+        {
+          "id": "847346c3-83e8-49c4-b59a-b07fd443db84",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 10000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1793820449516,
+          "contentHash": "1d27d58bfd1230da813f60bd4f16af5f1ae36d56ca9ab15ccade600152bd15ad",
+          "revision": "d0cb14c4-03bc-4f17-8443-2a38318822fc",
+          "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "f3181e83-a282-4cbb-ad93-e81af6503bb0",
+        "scope": "project",
+        "report": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/checks/f3181e83-a282-4cbb-ad93-e81af6503bb0.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 10000,
+            "contrast": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto"
+          }
+        },
+        "createdAt": 1793820686436,
+        "contentHash": "1d27d58bfd1230da813f60bd4f16af5f1ae36d56ca9ab15ccade600152bd15ad",
+        "revision": null,
+        "inputFingerprint": "d69b2d15b04e5372488e2ad44a98a1e8a8740817af1799e55a85ebdfe63a1340",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-47"
+    },
+    "revisions": {
+      "3b0edec6-f132-4022-a489-6d4d82f994ec": [
+        {
+          "scope": "full",
+          "id": "da7877a0-00a5-46c0-b11a-0b96cbe83a78-0",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1793820695184,
+          "contentHash": "5fed0252cb2c488091f1ffaf0d0a4f134bc71350348e22c311e75f5e12b1f79b",
+          "revision": "3b0edec6-f132-4022-a489-6d4d82f994ec",
+          "inputFingerprint": "7876d77bb9b29b539c25f1a8ac254cddd4a2b5b83d49b948b7f30c68ddec7ae5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        },
+        {
+          "scope": "full",
+          "id": "da7877a0-00a5-46c0-b11a-0b96cbe83a78-1",
+          "time": 6.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1793820695185,
+          "contentHash": "6a7ca8044ab115e237251cfa6585ad4de78f7908e9ddc2953fa806f7f6552983",
+          "revision": "3b0edec6-f132-4022-a489-6d4d82f994ec",
+          "inputFingerprint": "7876d77bb9b29b539c25f1a8ac254cddd4a2b5b83d49b948b7f30c68ddec7ae5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        },
+        {
+          "scope": "full",
+          "id": "da7877a0-00a5-46c0-b11a-0b96cbe83a78-2",
+          "time": 11.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1793820695185,
+          "contentHash": "17c9c88b39e4fc740493ff2c420b7d82ee2515ff693f226ae6c96499f1bee606",
+          "revision": "3b0edec6-f132-4022-a489-6d4d82f994ec",
+          "inputFingerprint": "7876d77bb9b29b539c25f1a8ac254cddd4a2b5b83d49b948b7f30c68ddec7ae5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        },
+        {
+          "scope": "full",
+          "id": "da7877a0-00a5-46c0-b11a-0b96cbe83a78-3",
+          "time": 12.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1793820695185,
+          "contentHash": "cfa31e32cd179cedc605b2503fb8971e15673b2153f4ae6cad0bc5f1ed560118",
+          "revision": "3b0edec6-f132-4022-a489-6d4d82f994ec",
+          "inputFingerprint": "7876d77bb9b29b539c25f1a8ac254cddd4a2b5b83d49b948b7f30c68ddec7ae5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        },
+        {
+          "scope": "full",
+          "id": "da7877a0-00a5-46c0-b11a-0b96cbe83a78-4",
+          "time": 22,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1793820695185,
+          "contentHash": "24ef0252f66224ad7b6ee8b20c119a5e57868d17dfee9e2dfdd2cd995a4009ec",
+          "revision": "3b0edec6-f132-4022-a489-6d4d82f994ec",
+          "inputFingerprint": "7876d77bb9b29b539c25f1a8ac254cddd4a2b5b83d49b948b7f30c68ddec7ae5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        },
+        {
+          "scope": "full",
+          "id": "da7877a0-00a5-46c0-b11a-0b96cbe83a78-5",
+          "time": 26.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1793820695185,
+          "contentHash": "2a1bf1202c7a73415b30abdeb399dfb061a04703f42ba8eafeaae706e5901fc7",
+          "revision": "3b0edec6-f132-4022-a489-6d4d82f994ec",
+          "inputFingerprint": "7876d77bb9b29b539c25f1a8ac254cddd4a2b5b83d49b948b7f30c68ddec7ae5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        },
+        {
+          "scope": "full",
+          "id": "da7877a0-00a5-46c0-b11a-0b96cbe83a78-6",
+          "time": 28.25,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1793820695185,
+          "contentHash": "2a1bf1202c7a73415b30abdeb399dfb061a04703f42ba8eafeaae706e5901fc7",
+          "revision": "3b0edec6-f132-4022-a489-6d4d82f994ec",
+          "inputFingerprint": "7876d77bb9b29b539c25f1a8ac254cddd4a2b5b83d49b948b7f30c68ddec7ae5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "47c21342-6d21-4c3b-bdb2-91c69213eeda"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-0",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-01-at-0.3s.png",
+        "time": 0.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "hook"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "158edbc23e7e9afffffddf1fe3ad7ae9ec4f6be636089ca1acd2eed63c07156e",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-1",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-02-at-1.65s.png",
+        "time": 1.65,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "hook mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "5ea660cb6b30a15da351116ea1ec248493e42817aeb312159a166849cfe558aa",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-2",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-03-at-3.6s.png",
+        "time": 3.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "drawing + sample-label"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "e517e1e2a24049d8c7aae1896002116547f60f25d0a2d6d616af486bbf848d99",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-3",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-04-at-4.15s.png",
+        "time": 4.15,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "drawing mid + sample-label mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "e517e1e2a24049d8c7aae1896002116547f60f25d0a2d6d616af486bbf848d99",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-4",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-05-at-5.3s.png",
+        "time": 5.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "upload"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "580dcf2512a41245f236d5a8815b470c12dfced1057961fe2ccb2ae9f8700496",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-5",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-06-at-6.1s.png",
+        "time": 6.1,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "processing + speed-label"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "e540f9b9989ed49ea6e259d8a2aeaabde33f0711945d399a91ee1c04999ae84c",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-6",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-07-at-7.05s.png",
+        "time": 7.05,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "processing mid + speed-label mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "4afb183b3d4d631d93b5413ac28724fc1b5c3b70966b9dbf58832b06179f398f",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-7",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-08-at-8.6s.png",
+        "time": 8.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "reading"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "2340da5a622db0104408e52474fa5063fb536fab80564b1f812873c7152a3a4b",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-8",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-09-at-9.967s.png",
+        "time": 9.967,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "approval"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "d4a76938afc8f6b37d5a186d9f901fc0d789cb8ac72be5cb2b13d683d86ef83c",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-9",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-10-at-11.584s.png",
+        "time": 11.584,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "approval mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "35ce02d4a342bd3656b627e32ee002060e6325743eaf5ddc5aecf2d87d8d3f02",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-10",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-11-at-13.8s.png",
+        "time": 13.8,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "prediction"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "1f16d4bddfa597a3ea5409aeb7b35561baf28398c59af693e7865bab8fcac417",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-11",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-12-at-17s.png",
+        "time": 17,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "prediction mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "0c75bcb682b1a041f09d96d9b20e3bf913f0acf2e8de85ca75ad41a4c6fd7757",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-12",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-13-at-20.8s.png",
+        "time": 20.8,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "closing-replay"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "ba2d8d0460e15aaf61b5a8eb1ba2b224e03e09e3a84d766ae53f36397fc10a82",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-13",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-14-at-22.5s.png",
+        "time": 22.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "closing-replay mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "6e75817b5d03ebec86f5f95f5929e08e6951c5df8341add0c7b2b32ee0dd7203",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-14",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-15-at-24.8s.png",
+        "time": 24.8,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "ending"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "2a1bf1202c7a73415b30abdeb399dfb061a04703f42ba8eafeaae706e5901fc7",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-15",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/beat-16-at-26.5s.png",
+        "time": 26.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "beat",
+            "label": "ending mid"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "2a1bf1202c7a73415b30abdeb399dfb061a04703f42ba8eafeaae706e5901fc7",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-16",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-01-1-at-3.1s.png",
+        "time": 3.1,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "81e2464e50c1fac0d0361d0a8948bb973884dcd823456823c96a1877918c4431",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-17",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-01-2-at-3.2s.png",
+        "time": 3.2,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "256008949ff48de47032ef616c7546d36dee120733824c90a646b2e1e134f27f",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-18",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-01-3-at-3.3s.png",
+        "time": 3.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut hook -> drawing"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "e027fcfc070d8881e3ed007e6728808679e1bcc34c30f1e394c4a8d482d959bf",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-19",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-01-4-at-3.4s.png",
+        "time": 3.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "158a21aad977d3bd4e2f46fea202ad5ba31039d03bbfd37f8bd2b5d69aae8a5b",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-20",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-01-5-at-3.5s.png",
+        "time": 3.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "e517e1e2a24049d8c7aae1896002116547f60f25d0a2d6d616af486bbf848d99",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-21",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-02-1-at-4.8s.png",
+        "time": 4.8,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "e517e1e2a24049d8c7aae1896002116547f60f25d0a2d6d616af486bbf848d99",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-22",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-02-2-at-4.9s.png",
+        "time": 4.9,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "e517e1e2a24049d8c7aae1896002116547f60f25d0a2d6d616af486bbf848d99",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-23",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-02-3-at-5s.png",
+        "time": 5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut drawing -> upload"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "ec13d7a022f5d115a12587d7b9a5513a7d88c3a1b7e8eac413d7db723324199b",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-24",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-02-4-at-5.1s.png",
+        "time": 5.1,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "286c386b0d2dc411e6b0c3856335669c7fe17bb0868d63035b814b99efa62739",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-25",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-02-5-at-5.2s.png",
+        "time": 5.2,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "516aa07f1a8489d5e99a93aeb7b7f2102f305f8caf20879e5031706f60f1c87c",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-26",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-03-1-at-5.6s.png",
+        "time": 5.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "d99d3bc863d2e73364ad006e4578e83d0f164c3fa72ef508abc684e9da74d6c5",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-27",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-03-2-at-5.7s.png",
+        "time": 5.7,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "b5510e5c3e4e5fed26f21a8100e6cb7319f06e9e30df610f2fdf154df705c19f",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-28",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-03-3-at-5.8s.png",
+        "time": 5.8,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut upload -> processing"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "743438cbb57d69f8dd41927acde31ff9370ad14873acc6fb672913594e58cba8",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-29",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-03-4-at-5.9s.png",
+        "time": 5.9,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491417,
+        "contentHash": "f1b8ff101616d4ff7818be330430dbf8d720042831202f3137968305c224986b",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-30",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-03-5-at-6s.png",
+        "time": 6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "6e5bc9523e41e2b3b93a8c00c2e19879b7f2f21222629df287c34f5686084276",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-31",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-04-1-at-8.1s.png",
+        "time": 8.1,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "4a3f342f2023c4f2ffe58087f287999344e4700ebc830c3ace5d19e1faa20755",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-32",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-04-2-at-8.2s.png",
+        "time": 8.2,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "48bc84338c73b97fa6b51a2ac9dd2cc29076d2843facc25bc72045cba3311961",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-33",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-04-3-at-8.3s.png",
+        "time": 8.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut processing -> reading"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "44c2cb0912b84024a24207a9c2e41df4764a87789fa88e335e12d6f7831db21a",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-34",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-04-4-at-8.4s.png",
+        "time": 8.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "8cf6580f9a847cc0bec2259db552061bddeef06ca02785a657343aa0a19fd586",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-35",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-04-5-at-8.5s.png",
+        "time": 8.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "2340da5a622db0104408e52474fa5063fb536fab80564b1f812873c7152a3a4b",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-36",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-05-1-at-9.467s.png",
+        "time": 9.467,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "2340da5a622db0104408e52474fa5063fb536fab80564b1f812873c7152a3a4b",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-37",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-05-2-at-9.567s.png",
+        "time": 9.567,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "2340da5a622db0104408e52474fa5063fb536fab80564b1f812873c7152a3a4b",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-38",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-05-3-at-9.667s.png",
+        "time": 9.667,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut reading -> approval"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "001711970b832717b23fdd6ed888af96dde78ac59e255de91d15a093aa049e89",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-39",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-05-4-at-9.767s.png",
+        "time": 9.767,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "e51d516fdca1bdd08d5f6e0a0d069cca76dc75bfe781f89c82163be9da140012",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-40",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-05-5-at-9.867s.png",
+        "time": 9.867,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "2332aa667770cedcb0ea9dcaef3ad362c2fb7bcdf8d372ea71c8d7fc6a98aae3",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-41",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-06-1-at-13.3s.png",
+        "time": 13.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "8157c918ce1a2fea3f195143c71c913f46142a4504fe8c53756e4232e67f557a",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-42",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-06-2-at-13.4s.png",
+        "time": 13.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "28ed0067dd377fbe6cb4dd29c904500f24c92f12aaeb6ad0fcc79388c34c28c0",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-43",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-06-3-at-13.5s.png",
+        "time": 13.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut approval -> prediction"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "500af1503af1b86d851b0c802c24eaf6c9a3d2947d063e2c31f84995675c14f5",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-44",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-06-4-at-13.6s.png",
+        "time": 13.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "4840ecae799d6e74c5bb12a16b08145b4c97b8e0b2183acac1f7f504cad65b87",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-45",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-06-5-at-13.7s.png",
+        "time": 13.7,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "94b8ee5225bb648b48bb5eb004f754fe71b9fdbef439a3a8ffa1cfd0db11203f",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-46",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-07-1-at-20.3s.png",
+        "time": 20.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491418,
+        "contentHash": "e3b02460d2e956842411487230c3d0a3c9344d77ec08e7117f0b1c49863cf195",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-47",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-07-2-at-20.4s.png",
+        "time": 20.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "0a7eb9e7b968e8dac214455c8afce728af66bd0d4ca2845916de215440bb7334",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-48",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-07-3-at-20.5s.png",
+        "time": 20.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut prediction -> closing-replay"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "78bde133730397d32ba176473cd294f629cfbdcbdf0ea35fd35dec40eef5c357",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-49",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-07-4-at-20.6s.png",
+        "time": 20.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "557e19a731062760b51f6333d552c365e37c2f629f8375ea0d127fe969edcab9",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-50",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-07-5-at-20.7s.png",
+        "time": 20.7,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "040b4672d3cdffb31fcca2805d817f51e6d7cc2772b1201cff2c3c5429176f46",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-51",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-08-1-at-24.3s.png",
+        "time": 24.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut -0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "c3e4c2e3f3fd0cff58524b322ef81deac9d496e2fae1f82423580c11c5d67e00",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-52",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-08-2-at-24.4s.png",
+        "time": 24.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "-0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "909532d5a862705e62526641968033fd14f13957b80b975baa02838e81a5bd65",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-53",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-08-3-at-24.5s.png",
+        "time": 24.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "cut closing-replay -> ending"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "057e032409b1d39f28d84f672844f4e742c94be715eb8c4287131e2a890c6aaa",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-54",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-08-4-at-24.6s.png",
+        "time": 24.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.1"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "ba09fd83b4e7d10870f09dd819e5c5bf4fd77283e3b3276d584dddf2ff2bf7c8",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "5b4bf919-8a07-48b2-bd10-9f41cb1dd2ce-55",
+        "image": "/Users/adamrowe/Projects/board-to-life/video/physics-x/.hyperframes/artifacts/snapshots/f4a6351d-eec0-4e96-a44b-24242d6a6a5d/seam-08-5-at-24.7s.png",
+        "time": 24.7,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "review": {
+            "role": "seam",
+            "label": "+0.2"
+          },
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1793820491419,
+        "contentHash": "d0e354ae4cd8f8b721df3019d4f2c21715a6fa704fd028936e14933c11267635",
+        "revision": null,
+        "inputFingerprint": "0d85616d485c134ba3183799e84111c4cbe9107e9c3436f0c5388cb090ffaa35",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "47c21342-6d21-4c3b-bdb2-91c69213eeda",
+      "completedAt": 1793820750885,
+      "output": "/Users/adamrowe/Projects/board-to-life/video/physics-x/renders/board-to-life-x.mp4",
+      "status": "completed",
+      "revision": "9e63cc4f-cb5b-43aa-b1d0-5cddbe04ef97"
+    },
+    "retainedRevisions": [
+      "9e63cc4f-cb5b-43aa-b1d0-5cddbe04ef97"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

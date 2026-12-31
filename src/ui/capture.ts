@@ -1,6 +1,10 @@
+import { SAMPLES, sampleUrl } from '../samples/scenes';
 import { h } from './dom';
 
-const SAMPLE_URL = '/samples/ramp-ball-dominoes.png';
+const SAMPLE_PICKS = [
+  { url: '/samples/ramp-ball-dominoes.png', title: 'Ball down a ramp into dominoes' },
+  ...SAMPLES.map((sample) => ({ url: sampleUrl(sample.id), title: sample.title })),
+];
 
 type CaptureHandlers = { onPhoto: (photo: Blob) => void };
 
@@ -59,8 +63,8 @@ export const renderCapture = (root: HTMLElement, { onPhoto }: CaptureHandlers): 
     else status.textContent = 'Could not take a photo from the camera. Try again or upload one.';
   });
 
-  const useSample = async (): Promise<void> => {
-    const response = await fetch(SAMPLE_URL);
+  const useSample = async (url: string): Promise<void> => {
+    const response = await fetch(url);
     onPhoto(await response.blob());
   };
 
@@ -75,11 +79,22 @@ export const renderCapture = (root: HTMLElement, { onPhoto }: CaptureHandlers): 
         { class: 'capture-actions' },
         h('label', { class: 'primary file', for: 'photo-input' }, 'Upload a photo', fileInput),
         h('button', { onclick: () => void startWebcam() }, 'Use the webcam'),
-        h('button', { class: 'quiet', onclick: () => void useSample() }, 'Use the sample drawing'),
       ),
       video,
       snap,
       status,
+      h(
+        'section',
+        { class: 'samples', 'aria-labelledby': 'samples-heading' },
+        h('h2', { id: 'samples-heading' }, 'No board to hand? Try a sample drawing'),
+        h(
+          'div',
+          { class: 'sample-grid' },
+          ...SAMPLE_PICKS.map((pick) =>
+            h('button', { class: 'sample', onclick: () => void useSample(pick.url) }, h('img', { src: pick.url, alt: '', loading: 'lazy' }), h('span', {}, pick.title)),
+          ),
+        ),
+      ),
     ),
   );
   return () => stopStream(video);

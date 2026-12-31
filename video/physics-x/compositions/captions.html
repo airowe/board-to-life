@@ -1,0 +1,20 @@
+<template>
+<style>
+#root{position:absolute;inset:0;pointer-events:none;color:#1d2433;font-family:Inter,sans-serif}.cap{position:absolute;left:192px;top:900px;width:1536px;height:140px;text-align:center;display:flex;align-items:center;justify-content:center;background:#f7f7f3;font-size:56px;font-weight:700;line-height:1.1}.words{display:block}
+</style>
+<div data-hf-id="hf-jn2k" id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+<div data-hf-id="hf-ry62" id="cap-hook" class="clip cap" data-start="0" data-duration="3.3"><span data-hf-id="hf-smsg" class="words">What if your whiteboard drawing<br data-hf-id="hf-x5px">could come to life?</span></div>
+<div data-hf-id="hf-yw72" id="cap-intro" class="clip cap" data-start="3.3" data-duration="2.5"><span data-hf-id="hf-qu95" class="words">We built Board To Life</span></div>
+<div data-hf-id="hf-214t" id="cap-lesson" class="clip cap" data-start="5.8" data-duration="2.5"><span data-hf-id="hf-jqbh" class="words">to turn classroom drawings<br data-hf-id="hf-rsrt">into interactive lessons.</span></div>
+<div data-hf-id="hf-eytn" id="cap-read" class="clip cap" data-start="8.3" data-duration="2.5"><span data-hf-id="hf-bhdz" class="words">Take a picture.<br data-hf-id="hf-szow">Check what the AI sees.</span></div>
+<div data-hf-id="hf-6glq" id="cap-approve" class="clip cap" data-start="10.8" data-duration="2.7"><span data-hf-id="hf-sw2s" class="words">Approve the scene.</span></div>
+<div data-hf-id="hf-wqbb" id="cap-predict" class="clip cap" data-start="13.5" data-duration="2.6"><span data-hf-id="hf-ski8" class="words">Students make a prediction…</span></div>
+<div data-hf-id="hf-ta0e" id="cap-reveal" class="clip cap" data-start="16.1" data-duration="4.4"><span data-hf-id="hf-6icr" class="words">…then run the simulation<br data-hf-id="hf-sldv">to see what happens.</span></div>
+<div data-hf-id="hf-r3ud" id="cap-closing" class="clip cap" data-start="20.5" data-duration="4"><span data-hf-id="hf-gy7g" class="words">Turn classroom drawings into experiments<br data-hf-id="hf-qluq">students can explore.</span></div>
+</div>
+<script>
+// Adapted from the installed caption-clip-wipe component; fixed caption groups stay editable.
+const tl=gsap.timeline({paused:true});
+[["cap-intro",3.3],["cap-lesson",5.8],["cap-read",8.3],["cap-approve",10.8],["cap-predict",13.5],["cap-reveal",16.1],["cap-closing",20.5]].forEach(([id,t])=>tl.fromTo('#'+id+' .words',{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',duration:0.13,ease:'power2.out'},t));
+tl.to({}, {duration:0.001},24.499);window.__timelines.captions=tl;
+</script></template>

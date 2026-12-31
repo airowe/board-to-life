@@ -143,6 +143,36 @@ button:disabled {
   margin: 24px 0;
 }
 
+.samples h2 {
+  font-size: 1rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+  margin: 32px 0 12px;
+}
+
+.sample-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.sample {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 8px 8px 10px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.sample img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+
 .webcam {
   width: 100%;
   border-radius: var(--radius);
